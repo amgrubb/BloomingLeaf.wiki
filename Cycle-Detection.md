@@ -25,6 +25,24 @@ e.x.
 ### Graph containing cycle
 
 **1. User click on Detect Cycles button**
+
 [[images/image6.png | height = 400px | width = 400px]]
+[[images/image7.png | height = 400px | width = 400px]]
+
+
+User can either clear the highlight by breaking the cycle in the graph or navigating to Clear button to clear highlight.
+
+
+i.e.
+**User click on Clear tab and click on Cycle Highlighting**
+[[images/image8.png | height = 400px | width = 400px]]
+[[images/image9.png | height = 400px | width = 400px]]
+
+
+
+
+
+
+
 
 
