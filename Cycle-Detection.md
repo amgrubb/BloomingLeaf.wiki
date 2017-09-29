@@ -24,7 +24,11 @@ As a goal graph becomes larger and more complicated users may accidentally creat
 
 ## **Cycle Detection Usage**
 
-**1. User click on Detect Cycles button**
+**1. Detecting Cycles**
+
+
+Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar(see **Figure 3**)
+
 
 [[images/image4.png | height = 400px | width = 400px]]
 
@@ -38,8 +42,7 @@ As a goal graph becomes larger and more complicated users may accidentally creat
 
 ### Graph containing cycle
 
-**1. Detecting Cycles **
-Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar(see **Figure 3**)
+
 
 [[images/image7.png | height = 400px | width = 400px]]
 
