@@ -13,17 +13,16 @@ Here is a second more example, suppose there are three goals: buy an iPhone, the
 
 Now suppose for someone thought that you he needs to buy a house before buying an iPhone, then this would create a cycle looking like this:
 
+**Figure 2.**
+
+[[images/image12.png | height = 400px | width = 400px]]
 
 
-[[images/image2.png | height = 400px | width = 400px]]
-
-With the new feature, as a graph becomes more complicated and more entities are added, user could possibly have created a graph that has a cycle without knowing it. Using this feature, user can simply click on the Detect Cycles button to check if there's any cycle in the graph.
+As a goal graph becomes larger and more complicated users may accidentally create cycles in their goal graph. Using this feature, users can detect and correct these cycles prior to analysis.
 
 
 
-***
-
-### Graph with no cycle
+## **Cycle Detection Usage**
 
 **1. User click on Detect Cycles button**
 
@@ -39,7 +38,8 @@ With the new feature, as a graph becomes more complicated and more entities are 
 
 ### Graph containing cycle
 
-**1. User click on Detect Cycles button**
+**1. Detecting Cycles **
+Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar(see **Figure 3**)
 
 [[images/image7.png | height = 400px | width = 400px]]
 
