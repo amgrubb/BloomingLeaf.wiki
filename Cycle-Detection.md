@@ -27,12 +27,13 @@ As a goal graph becomes larger and more complicated users may accidentally creat
 **1. Detecting Cycles**
 
 
-Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar(see **Figure 3**)
+Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar(see **Figure 3.**)
 
 
-[[images/image4.png | height = 400px | width = 400px]]
+[[images/image13.png | height = 400px | width = 800px]]
+**Figure 3 : BloomingLeaf **
 
-**2. No cycle detected.**
+**2. Cycle Detection Results.**
 
 
 [[images/image5.png | height = 400px | width = 400px]]
