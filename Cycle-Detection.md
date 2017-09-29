@@ -36,7 +36,17 @@ Whenever the user wants to use the cycle detection feature, they click the Detec
 
 
 **2. Cycle Detection Results.**
-Once clicked, a popup dialog will appear
+Once clicked, a popup dialog will appear.
+Figure 3.a shows the result when no cycles are detected. Figure 3.b shows the result when a cycle is detected.
+
+
+[[images/image14a.png | height = 400px | width = 800px]]
+**Figure 3.a**
+
+[[images/image14b.png | height = 400px | width = 800px]]
+**Figure 3.b**
+
+
 
 
 [[images/image5.png | height = 400px | width = 400px]]
