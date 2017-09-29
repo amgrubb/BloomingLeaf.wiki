@@ -3,15 +3,17 @@
 Version 1.0 of the BloomingLeaf introduced a feature to allow users detect cycle in the graphs. The analysis feature in BloomingLeaf allow users to create future evolutions of goal graph. However, the formal framework that BloomingLeaf uses, assumes that goal model is a directed acyclic graph, mean the goal graph does not contain any cycles. For example, the following shows a cycle of three graphs.
 
 [[images/image10.png | height = 400px | width = 400px]]
+
 The behaviour of BloomingLeaf's analysis has not been validated for graphs with cycles.
+Here is a second more example, suppose there are three goals: buy an iPhone, then buy a car, and then buy a house. So based on our description the graph would look like 
+
+**Figure 1.** 
+
+[[images/image11.png | height = 400px | width = 400px]]
+
+Now suppose for someone thought that you he needs to buy a house before buying an iPhone, then this would create a cycle looking like this:
 
 
-Here is a second more example, suppose there are three goals: buy a house, buy a car, and buy an iPhone. So based on our description the graph would look like figure 1. : 
-
-
-[[images/image1.png | height = 400px | width = 400px]]
-
-However, if for some odd reason, someone thought that buying a insurance depended on finding a realtor, finding a realtor depended on buying a mortgage, and lastly buying a mortgage depended on getting an insurance, then this would inevitably create a cycle.
 
 [[images/image2.png | height = 400px | width = 400px]]
 
