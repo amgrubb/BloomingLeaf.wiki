@@ -10,7 +10,9 @@ However, if for some odd reason, someone thought that buying a insurance depende
 
 With the new feature, as a graph becomes more complicated and more entities are added, user could possibly have created a graph that has a cycle without knowing it. Using this feature, user can simply click on the Detect Cycles button to check if there's any cycle in the graph.
 
-e.x.
+
+
+***
 
 ### Graph with no cycle
 
@@ -18,15 +20,18 @@ e.x.
 
 [[images/image4.png | height = 400px | width = 400px]]
 
-**2. No cycle detected. **
+**2. No cycle detected.**
+
 
 [[images/image5.png | height = 400px | width = 400px]]
+
+***
+
 
 ### Graph containing cycle
 
 **1. User click on Detect Cycles button**
 
-[[images/image6.png | height = 400px | width = 400px]]
 [[images/image7.png | height = 400px | width = 400px]]
 
 
@@ -35,8 +40,10 @@ User can either clear the highlight by breaking the cycle in the graph or naviga
 
 i.e.
 **User click on Clear tab and click on Cycle Highlighting**
+
 [[images/image8.png | height = 400px | width = 400px]]
 [[images/image9.png | height = 400px | width = 400px]]
+
 
 
 
