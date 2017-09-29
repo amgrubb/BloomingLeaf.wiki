@@ -36,46 +36,35 @@ Whenever the user wants to use the cycle detection feature, they click the Detec
 
 
 **2. Cycle Detection Results.**
+
+
+
+
 Once clicked, a popup dialog will appear.
 Figure 3.a shows the result when no cycles are detected. Figure 3.b shows the result when a cycle is detected.
 
+**Figure 3.a Resulted from no cycle**
 
-[[images/image14a.png | height = 400px | width = 800px]]
-**Figure 3.a**
+[[images/14a.png | height = 400px | width = 500px]]
 
-[[images/image14b.png | height = 400px | width = 800px]]
-**Figure 3.b**
+**Figure 3.b Resulted from cycle**
 
-
-
-
-[[images/image5.png | height = 400px | width = 400px]]
-
-***
-
-
-### Graph containing cycle
+[[images/14b.png | height = 400px | width = 500px]]
 
 
 
-[[images/image7.png | height = 400px | width = 400px]]
+**3. Understanding and Clearing Cycles**
+If the goal graph contains cycles, the goals will now be highlighted in red. The user should remove at least one link from the goal graph to break the cycle. When the user removes a link breaking the cycle, red highlighted in nodes in the cycle will return to their original colour. 
+
+If the user wishes to clear the red highlighting without deleting a link, the user can click on Clear button in the top menu panel and the Cycle Highlighting as show in Figure 4.a with the results in Figure 4.b
 
 
-User can either clear the highlight by breaking the cycle in the graph or navigating to Clear button to clear highlight.
+**Figure 4.a**
 
-
-i.e.
-**User click on Clear tab and click on Cycle Highlighting**
-
-[[images/image8.png | height = 400px | width = 400px]]
-[[images/image9.png | height = 400px | width = 400px]]
-
+[[images/image15a.png | height = 400px | width = 500px]]
 
 
 
+**Figure 4.b**
 
-
-
-
-
-
+[[images/image15b.png | height = 400px | width = 500px]]
