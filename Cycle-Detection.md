@@ -31,9 +31,12 @@ Whenever the user wants to use the cycle detection feature, they click the Detec
 
 
 [[images/image13.png | height = 400px | width = 800px]]
-**Figure 3 : BloomingLeaf **
+
+**Figure 3**
+
 
 **2. Cycle Detection Results.**
+Once clicked, a popup dialog will appear
 
 
 [[images/image5.png | height = 400px | width = 400px]]
