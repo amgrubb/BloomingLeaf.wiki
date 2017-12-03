@@ -1,1 +1,1 @@
-""
+Version 1.0 of BloomingLeaf introduced a feature to allow users to set Absolute and Relative assignments for User Defined objects.
