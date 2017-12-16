@@ -6,3 +6,9 @@ Our testing environment runs on html page with visualization that describes each
 | [[images/testEnv.png | height = 500px]] | 
 
 As we can see, the example test page runs two examples of Cycle Detection feature, one with a loop detected and another one with no loop detected. Our testing code will test to check if the returned value of cycle detection function returns correct value. 
+
+## **Detail specification of our testing environment**
+Our testing code resides in 
+/leaf-ui/test directory and each Javascript file in this directory is referenced by testRunner.html file under /leaf-ui.
+In our test, we will load json file that represents different modelling scheme and for each model representation, we test each of our main features to verify the behaviour of our features are running correctly.
+
