@@ -25,5 +25,11 @@ Our Absolute Relative table will allow users to set Time Points of Absolute Inte
 
 Users can also go back to the model and add more Goals and constraint links and the table will update with already saved entries along with new entries for added models.
 
+For example, user has added two more Goals: Goal 4 and Goal 5, and added a constraint link of or|no from Goal 4 to Goal 5 : 
+[[images/absRel3.png | height = 450px]]
+ 
+Then, if we go back to our Absolute Relative Table, then users will see new entires appended to the table : 
+[[images/absRel4.png | height = 450px]] 
+
 
 
