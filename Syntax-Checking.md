@@ -9,4 +9,7 @@ For example, as seen in Figure 1, we have a valid Goal modelling as such :
 
 However, suppose one of a link from source Goal to sink Goal changed to **or** link as such in Figure 2.
 
+|[[images/SyntaxCheck1.png]]|
+|:--:|
+|Figure 1 : Three goals with all same constraint links destined to a single node|
 
