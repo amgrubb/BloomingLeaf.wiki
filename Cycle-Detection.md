@@ -5,7 +5,7 @@ The behaviour of BloomingLeaf's analysis has not been validated for graphs with 
 
 
 
-| [[images/image10.png | height = 250px]] | 
+| [[images/image10.png]] | 
 |:---:| 
 | *Figure 1: Cycle of three goals.* |
 
@@ -14,7 +14,7 @@ The behaviour of BloomingLeaf's analysis has not been validated for graphs with 
 Figure 2 shows a simple goal graph with three goals: `Buy an iPhone`, `Buy a car`, and `Buy a house`.
 Suppose that someone thought that they needed to `Buy a house` before `Buying an iPhone`, then their goal graph (see Figure 3) would contain a cycle.
 
-| [[images/image11.png | height = 250px]] | [[images/image12.png | height = 250px]] |
+| [[images/image11.png]] | [[images/image12.png]] |
 |:--:| :--:| 
 | *Figure 2: Buy a car goal graph without a cycle.* | *Figure 3: Buy a car goal graph with a cycle.* |
 
@@ -25,7 +25,7 @@ As a goal graph becomes larger and more complicated users may accidentally creat
 **1. Detecting Cycles**
 Whenever the user wants to use the cycle detection feature, they click the Detect Cycles button from the top menu bar (see Figure 4).
 
-| [[images/image13.png | height = 400px]] | 
+| [[images/image13.png ]] | 
 |:--:| 
 | *Figure 4: Screenshot of BloomingLeaf, showing the Detect Cycles button.* |
 
@@ -34,7 +34,7 @@ Whenever the user wants to use the cycle detection feature, they click the Detec
 Once clicked, a popup dialog will appear.
 Figure 5 shows the result when no cycles are detected. Figure 6 shows the result when a cycle is detected.
 
-| [[images/14a.png | height = 300px]] | [[images/14b.png | height = 300px]] | 
+| [[images/14a.png]] | [[images/14b.png]] | 
 |:--:|:--:|
 | *Figure 5: Result when no cycles are detected.* | *Figure 6: Result when cycles are detected* |
 
@@ -43,6 +43,6 @@ If the goal graph contains cycles, the goals will now be highlighted in red. The
 
 If the user wishes to clear the red highlighting without deleting a link, the user can click on Clear button in the top menu panel and the Cycle Highlighting as shown in Figure 7.
 
-| [[images/image15a.png | height = 400px]] | 
+| [[images/image15a.png ]] | 
 |:--:| 
 | *Figure 7: Screenshot of BloomingLeaf, showing the Clear -> Cycle Highlighting button.* |
