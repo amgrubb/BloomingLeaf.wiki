@@ -15,10 +15,24 @@ In Figure 2, it shows list of possible values in Initial Satisfaction Value drop
 |Figure 2 : List of values in dropdown box for Initial Satisfaction Value |
 
 Once the user selects the Initial Satisfaction value, user has an option to specify Function Type value.
-Figure 3 list all the selectable values in Function Type value dropdown menu.
+Following table list all the selectable values in Function Type value dropdown menu.
+
+|Function Type values|
+|--------|
 |Constant|
-|:--:|
 |Stochastic|
 |Increase|
+|Decrease|
+|Stochastic-Constant|
+|Constant-Stochastic|
+|Monotonic Positive|
+|Monotonic Negative|
+|Satisfied Denied|
+|Denied Satisfied|
+|User Defined|
 
+For User Defined value, user will have an additional option to add either Constant, Increase, Stochastic, or Decrease values. Moreover, user can set repeats as see in Figure 4.
+|[[images/elemPanel2.png]]|
+|:--:|
+|Figure 2 : List of values in dropdown box for Initial Satisfaction Value |
 
