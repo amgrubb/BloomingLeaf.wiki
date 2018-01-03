@@ -3,8 +3,10 @@
 Version 1.0 of BloomingLeaf introduced a feature to allow users to detect cycles in goal graphs. The analysis feature in BloomingLeaf allows users to create future evolutions of goal graphs. However, the formal framework that BloomingLeaf uses, assumes that goal models are a directed acyclic graph, meaning the goal graph does not contain any cycles. For example, the screenshot in Figure 1 is a cycle of three goals.
 The behaviour of BloomingLeaf's analysis has not been validated for graphs with cycles.
 
+
+
 | [[images/image10.png | height = 250px]] | 
-|:--:| 
+|:---:| 
 | *Figure 1: Cycle of three goals.* |
 
 ### Example
