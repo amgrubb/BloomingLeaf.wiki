@@ -36,7 +36,7 @@ Figure 5 shows the result when no cycles are detected. Figure 6 shows the result
 
 | [[images/14a.png]] | [[images/14b.png]] | 
 |:--:|:--:|
-| *Figure 5: Result when no cycles are detected.* | *Figure 6: Result when cycles are detected* |
+| *Figure 5: Result when cycles are detected.* | *Figure 6: Result when no cycles are detected* |
 
 **3. Understanding and Clearing Cycles**
 If the goal graph contains cycles, the goals will now be highlighted in red. The user should remove at least one link from the goal graph to break the cycle. When the user removes a link breaking the cycle, red highlighted nodes in the cycle will return to their original colour. 
