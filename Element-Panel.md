@@ -32,7 +32,8 @@ Following table list all the selectable values in Function Type value dropdown m
 |User Defined|
 
 For User Defined value, user will have an additional option to add either Constant, Increase, Stochastic, or Decrease values. Moreover, user can set repeats as see in Figure 4.
-|[[images/elemPanel2.png]]|
+
+|[[images/elemPanel3.png]]|
 |:--:|
-|Figure 2 : List of values in dropdown box for Initial Satisfaction Value |
+|Figure 4 : User Defined function type.  |
 
