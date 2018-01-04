@@ -58,7 +58,46 @@ BloomingLeaf
 
 ## **Steps to set-up Testing Environment**
 1. Install NodeJS under ```\leaf-ui``` directory. For installing NodeJS, please refer here : https://nodejs.org/en/download/
-2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```leaf-ui``` directory. For steps to install Mocha JS, please refer to here : https://mochajs.org/
-3. Once Mocha JS is installed, everything is set and to add more test-cases, it needs to be added in testScript.js.
-For ease of testing, if one wants to test if one of the feature is behaving correctly, they should do so by first exporting Goal Modelling from BloomingLeaf
+2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```\leaf-ui``` directory. For steps to install Mocha JS, please refer to here : https://mochajs.org/
+3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory. For steps to install ```chai``` framework, please refer to here : http://chaijs.com/guide/styles/#differences
+4. Once Mocha JS is installed, everything is set to go and to add more test-cases, it needs to be added in testScript.js.
+For ease of testing, if one wants to test if one of the feature is behaving correctly, they should do so by first exporting Goal Modelling as json format from BloomingLeaf(_Figure 2_)
+
+|[[images/testingSave.png]] |
+|---|
+|Figure 2 : Click on Save button to export the Goal Modelling in json|
+5. Once the json file for Goal Model has been exported, save the file under ```\blooming_test```. To access json file(call it _**cycle_loop1.json**_), first one must load the json file asynchronously. To do so, one should first load json file by self-invoking functions
+i.e.
+```javascript
+var source = (function() {
+  var sourceData;
+
+  function getData(done) {
+    if(sourceData){
+      done(sourceData);
+    } else {
+      $.getJSON("./blooming_test/cycle_loop1.json", function(data) {
+        sourceData = data;
+        done(data);
+      });
+    }
+  }
+  return {
+    getData: getData
+  };
+})();
+```
+Following example of code will first load the json file before executing other codes. Once json file is loaded, one can write a test case. For the sake of the example, we are going to expect that cycle_loop1.json test Cycle Detection feature and want to ensure that Goal Model contains cycle. Following is snippet of how the code looks like : 
+```javascript
+describe('Cycle Check 1', function() {
+  it('Loop 1', function () {
+   var isCycle = cycleCheck(links,nodes);
+   .
+   .
+   .
+   expect.(isCycle).(true);
+})
+```
+```describe``` in Mocha JS is way for describing what the test is about and ```it``` identifies each individual sub-tests.
+There are different flavours of assertion, for more information please refer to here : http://chaijs.com/guide/styles/#differences
 
