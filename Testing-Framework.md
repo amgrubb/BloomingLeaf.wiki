@@ -4,7 +4,7 @@ BloomingLeaf is a project that is built upon previous work in GrowingLeaf : http
 
 Our testing environment runs on html page with visualization that describes each test and the status of each test runs.
 
-| [[images/testEnv.png]]|
+| [[images/testImage_2.png]]|
 |---|
 |Figure 1|
 
