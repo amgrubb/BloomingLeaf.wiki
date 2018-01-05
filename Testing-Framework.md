@@ -101,3 +101,11 @@ describe('Cycle Check 1', function() {
 ```describe``` in Mocha JS is way for describing what the test is about and ```it``` identifies each individual sub-tests.
 There are different flavours of assertion, for more information please refer to here : http://chaijs.com/guide/styles/#differences
 
+
+## **Running the Testing Environment**
+1. Open Terminal and navigate to the leaf-ui folder (e.g., BloomingLeaf/leaf-ui).
+2. Run `php -S localhost:8080`. Leave terminal window running.
+3. Open Chrome and enter `http://localhost:8080/testRunner.html` in address bar.
+4. See test results.
+5. `Press Ctrl-C' in terminal to stop local host.
+
