@@ -57,10 +57,16 @@ BloomingLeaf
 **_index.html_** is our main front-end html file for BloomingLeaf and most of Goal Modelling manipulations are performed by **main.js**. The testing framework has its own front-end html file that looks like _Figure 1_ and all the testing scripts are under ```\blooming_test``` directory.
 
 ## **Steps to set-up Testing Environment**
-1. Install NodeJS under ```\leaf-ui``` directory. For installing NodeJS, please refer here : https://nodejs.org/en/download/
-2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```\leaf-ui``` directory. For steps to install Mocha JS, please refer to here : https://mochajs.org/
-3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory. For steps to install ```chai``` framework, please refer to here :http://chaijs.com/guide/installation/
-4. Once Mocha JS is installed, everything is set to go and to add more test-cases, it needs to be added in testScript.js.
+1. Install NodeJS under ```\leaf-ui``` directory:
+
+    a. Install npm: https://docs.npmjs.com/getting-started/installing-node (include Homebrew https://docs.brew.sh/Installation.html#2).
+
+    b. In terminal run `npm init`.
+
+2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```\leaf-ui``` directory, by running `npm install mocha` in terminal. For detailed steps to install Mocha JS, see https://mochajs.org/.
+3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory by running `nam install chai` in terminal. For detailed steps to install ```chai``` framework, see http://chaijs.com/guide/installation/.
+4. Once Mocha JS and Chai are installed, everything is set to go and to add more test-cases, it needs to be added in testScript.js.
+
 For ease of testing, if one wants to test if one of the feature is behaving correctly, they should do so by first exporting Goal Modelling as json format from BloomingLeaf(_Figure 2_)
 
 |[[images/testingSave.png]] |
@@ -108,4 +114,3 @@ There are different flavours of assertion, for more information please refer to 
 3. Open Chrome and enter `http://localhost:8080/testRunner.html` in address bar.
 4. See test results.
 5. `Press Ctrl-C' in terminal to stop local host.
-
