@@ -59,7 +59,7 @@ BloomingLeaf
 ## **Steps to set-up Testing Environment**
 1. Install NodeJS under ```\leaf-ui``` directory. For installing NodeJS, please refer here : https://nodejs.org/en/download/
 2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```\leaf-ui``` directory. For steps to install Mocha JS, please refer to here : https://mochajs.org/
-3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory. For steps to install ```chai``` framework, please refer to here : http://chaijs.com/guide/styles/#differences
+3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory. For steps to install ```chai``` framework, please refer to here :http://chaijs.com/guide/installation/
 4. Once Mocha JS is installed, everything is set to go and to add more test-cases, it needs to be added in testScript.js.
 For ease of testing, if one wants to test if one of the feature is behaving correctly, they should do so by first exporting Goal Modelling as json format from BloomingLeaf(_Figure 2_)
 
