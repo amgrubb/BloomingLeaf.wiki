@@ -1,6 +1,6 @@
 ## **Element Panel Overview**
 
-On BloomingLeaf, for any Elements (**Goal, Task, Soft Goal, and Resource**), users has an ability to set Initial Satisfaction Value and Function Type values. For example, in Figure 1, it highlights the area for Element panel. 
+On BloomingLeaf, for any Elements (**Goal, Task, Soft Goal, and Resource**), users have the ability to set Initial Satisfaction Value and Function Type values. For example, in Figure 1, the Element panel is highlighted with a red box.
 
 
 |[[images/elemPanel1.png]]|
@@ -8,14 +8,14 @@ On BloomingLeaf, for any Elements (**Goal, Task, Soft Goal, and Resource**), use
 |Figure 1 : Area in red rectangle box is Element panel|
 
 
-In Figure 2, it shows list of possible values in Initial Satisfaction Value dropdown box.
+In Figure 2 shows the list of possible values in the Initial Satisfaction Value dropdown box.
 
 |[[images/elemPanel2.png]]|
 |:--:|
 |Figure 2 : List of values in dropdown box for Initial Satisfaction Value |
 
-Once the user selects the Initial Satisfaction value, user has an option to specify Function Type value.
-Following table list all the selectable values in Function Type value dropdown menu.
+Once the user selects an Initial Satisfaction value, the user has the option to specify a Function Type value.
+The following table lists all the selectable values in the Function Type value dropdown menu.
 
 |Function Type values|
 |--------|
@@ -31,7 +31,7 @@ Following table list all the selectable values in Function Type value dropdown m
 |Denied Satisfied|
 |User Defined|
 
-For User Defined value, user will have an additional option to add either Constant, Increase, Stochastic, or Decrease values. Moreover, user can set repeats as see in Figure 4.
+For User Defined values, user will have an additional option to add either Constant, Increase, Stochastic, or Decrease values. The user can also create a repeating function by defining the boundaries of the repeats (see Figure 4).
 
 |[[images/elemPanel3.png]]|
 |:--:|
