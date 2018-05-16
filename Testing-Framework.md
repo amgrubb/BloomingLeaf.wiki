@@ -64,7 +64,7 @@ BloomingLeaf
     b. In terminal run `npm init`.
 
 2. Once NodeJS is installed in the directory, install Mocha JS testing framework under ```\leaf-ui``` directory, by running `npm install mocha` in terminal. For detailed steps to install Mocha JS, see https://mochajs.org/.
-3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory by running `nam install chai` in terminal. For detailed steps to install ```chai``` framework, see http://chaijs.com/guide/installation/.
+3. Once Mocha JS is installed, install ```chai``` framework under ```\leaf-ui``` directory by running `npm install chai` in terminal. For detailed steps to install ```chai``` framework, see http://chaijs.com/guide/installation/.
 4. Once Mocha JS and Chai are installed, everything is set to go and to add more test-cases, it needs to be added in testScript.js.
 
 For ease of testing, if one wants to test if one of the feature is behaving correctly, they should do so by first exporting Goal Modelling as json format from BloomingLeaf(_Figure 2_)
